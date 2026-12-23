@@ -1,11 +1,32 @@
 {
-  "updated_at": "2026-12-22T23:30:45.952Z",
+  "updated_at": "2026-12-23T06:29:37.704Z",
   "source": {
     "name": "金井哲也｜認知症専門医",
     "profile_url": "https://note.com/dementiacom",
     "feed_url": "https://note.com/dementiacom/rss"
   },
   "items": [
+    {
+      "title": "70代・80代の友人たちが建てた8戸の家。米国「グレイシャー・サークル」の暮らし・費用・およそ12年後【コレクティブハウスの暮らし 第54回】",
+      "permalink": "https://note.com/dementiacom/n/n09f3c58a9154",
+      "image_url": "https://assets.st-note.com/production/uploads/images/354247297/rectangle_large_type_2_38924497400a0433b056bc69564dbdfa.jpeg?width=800",
+      "published_at": "2026-12-23T04:39:13.000Z",
+      "excerpt": "共用の家の大きな台所と食堂。住人たちは週に3回、丸いテーブルを囲み、料理人がつくった食事をいっしょに食べます。居間では「分かち合い」の集まりと、運営の話し合い。小さな運動の部屋もあります。木々にふちどられた曲がった小道の先に、4戸ずつの2棟が向かい合って建ち、片方の端には木かげの中庭、もう片方の端には噴水——。米国カリフォルニア州の報道…"
+    },
+    {
+      "title": "地域で役割を持ち続けたい。どこに相談できる？ 地域で活動できる場は、地域包括支援センターや役所の窓口で聞けます（本人たちのガイド）【認知症の気になる疑問】",
+      "permalink": "https://note.com/dementiacom/n/n4b8a9bdae28f",
+      "image_url": "https://assets.st-note.com/production/uploads/images/354205920/rectangle_large_type_2_c4959492039a9699897be6eb979d76e3.jpeg?width=800",
+      "published_at": "2026-12-23T03:04:42.000Z",
+      "excerpt": "「認知症と診断されたけれど、これからも地域で何か役に立ちたい。でも、どこに聞けばいいのだろう」。こうした思いを、ご本人やご家族から聞くことがあります。検索では「認知症 地域活動 参加」という言葉が調べられています。この疑問に、認知症専門医として、認知症の本人たちが作ったガイドと、国の認知症施策推進基本計画をもとにお答えします。 この記事…"
+    },
+    {
+      "title": "食事と一緒に、顔を合わせる──アメリカ「Meals on Wheels」は、なぜ孤立した高齢の方の玄関に届いたのか【孤独・孤立対策の先進例 #046】",
+      "permalink": "https://note.com/dementiacom/n/nda28b82fff68",
+      "image_url": "https://assets.st-note.com/production/uploads/images/354139518/rectangle_large_type_2_a0ed893d01db284d7c44f29faa5c6d0f.jpeg?width=800",
+      "published_at": "2026-12-23T00:33:04.000Z",
+      "excerpt": "たとえば、こんな様子です。玄関でボランティアが食事を手渡し、あいさつを交わしながら、いつもと様子が違わないかに目を配る。アメリカの「Meals on Wheels（ミールズ・オン・ウィールズ）」は、家から出にくい高齢の方に食事を届ける地域の配食サービスの総称で、全米で約5,000の地域の団体が担っています。届けるのは食事だけではありませ…"
+    },
     {
       "title": "認知症の本人と家族が、町づくりの舵を取る──オーストラリア「認知症にやさしいキアマ」【コミュニティデザインの実例 #086】",
       "permalink": "https://note.com/dementiacom/n/n6e156ead0f5d",
@@ -40,27 +61,6 @@
       "image_url": "https://assets.st-note.com/production/uploads/images/353604811/rectangle_large_type_2_b1e68fd4fa71bd0a05096af778197603.jpeg?width=800",
       "published_at": "2026-12-22T00:34:13.000Z",
       "excerpt": "お寺には、仏さまへのお供えとして、お菓子や果物、お米や缶詰などが集まります。そのお供えを、仏さまからの「おさがり」としていただき、さまざまな事情で困りごとを抱えるひとり親家庭へ「おすそわけ」する──。奈良県に事務局を置く認定NPO法人「おてらおやつクラブ」の活動です。家庭に直接届ける箱は、送り主のお寺と届け先の家庭のどちらの個人情報も伝…"
-    },
-    {
-      "title": "図書館が人を集め、まちが育つ──岩手県紫波町の「オガール」【コミュニティデザインの実例 #085】",
-      "permalink": "https://note.com/dementiacom/n/n186cf0df6e10",
-      "image_url": "https://assets.st-note.com/production/uploads/images/353564101/rectangle_large_type_2_1ebe5c84d1bc8349b826f1f760c987a9.jpeg?width=800",
-      "published_at": "2026-12-21T22:52:33.000Z",
-      "excerpt": "駅前に、図書館と産直と広場がある。図書館の隣で野菜を買い、芝生の広場で子どもが走り回り、同じ建物には子育ての支援の場所やクリニックも入っている。 岩手県紫波町（しわちょう）の「オガール」は、町が持っていた駅前の空き地に、こうした場所をまとめてつくったまちです。今回は国内編として、建物の話だけでなく「人が集まり続けるしくみ」として、この取…"
-    },
-    {
-      "title": "若いひとり暮らしでコレクティブハウスに住む：単身の住人をふくむ調査から見たメリットと注意点【コレクティブハウスの暮らし 第51回】",
-      "permalink": "https://note.com/dementiacom/n/n695759d4e5f8",
-      "image_url": "https://assets.st-note.com/production/uploads/images/353368286/rectangle_large_type_2_7e3a4cc38afe088e13f33f745c71c3ef.jpeg?width=800",
-      "published_at": "2026-12-21T11:43:44.000Z",
-      "excerpt": "「コレクティブハウスは、子育ての家族や高齢の人のための住まいでしょう？ 20代、30代のひとり暮らしには関係がないのでは」。そう思う方は多いと思います。 認知症専門医の金井哲也です。今回はテーマ編。日本のコレクティブハウスに住んでいる単身の人について、大学の研究報告・居住者アンケート・公式サイトを読んで、分かっていることと、まだ分かって…"
-    },
-    {
-      "title": "施設に入っている人のせん妄、その後の1年は？ カナダ・オンタリオ州の施設入所者92,005人の研究【認知症の論文紹介】",
-      "permalink": "https://note.com/dementiacom/n/n78b3d30d3f5f",
-      "image_url": "https://assets.st-note.com/production/uploads/images/353312811/rectangle_large_type_2_f20695cac89de3785ca9e224110c5321.jpeg?width=800",
-      "published_at": "2026-12-21T10:00:47.000Z",
-      "excerpt": "「施設に入っている家族が、急に混乱した。落ち着いたあと、元に戻るのだろうか」――たとえば、こんな心配です。 この心配に関わる研究を、認知症専門医として、2024年に医学誌 Journal of the American Geriatrics Society に掲載された論文のデータで紹介します。カナダ・オンタリオ州の長期療養の施設（介護…"
     }
   ]
 }
