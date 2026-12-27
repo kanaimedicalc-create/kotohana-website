@@ -1,11 +1,32 @@
 {
-  "updated_at": "2026-12-27T06:28:41.050Z",
+  "updated_at": "2026-12-27T13:55:09.807Z",
   "source": {
     "name": "金井哲也｜認知症専門医",
     "profile_url": "https://note.com/dementiacom",
     "feed_url": "https://note.com/dementiacom/rss"
   },
   "items": [
+    {
+      "title": "社宅を建て替えずに生かす。1つの建物に2つの暮らし方がある、東京都町田市「コレクティブハウス本町田」の暮らし・費用・課題【コレクティブハウスの暮らし 第63回】",
+      "permalink": "https://note.com/dementiacom/n/n618da0f932f3",
+      "image_url": "https://assets.st-note.com/production/uploads/images/356741680/rectangle_large_type_2_24cebd3d4ecc049b129adae62631bd78.jpeg?width=800",
+      "published_at": "2026-12-27T11:42:53.000Z",
+      "excerpt": "業務用の大きなオーブンもある共用の台所で、その日の当番が中心になって、みんなの食事をつくります。食べる時間も場所も自由です。それでも、みんなで食卓を囲むひとときは、この家の暮らしを象徴する場面だ——。町田市の地域情報誌「まちびと」（2021年3月発行）は、市内で初めてできたコレクティブハウスを、そう紹介しています。 認知症専門医の金井哲…"
+    },
+    {
+      "title": "食事と認知症予防、根拠はどこまで確か？ 食事のパターンと栄養素を分けて整理した総説【認知症の論文紹介】",
+      "permalink": "https://note.com/dementiacom/n/nc6ad57be9d6d",
+      "image_url": "https://assets.st-note.com/production/uploads/images/356684314/rectangle_large_type_2_93bc1c2d19f9af8108cadfb0ddb6b550.jpeg?width=800",
+      "published_at": "2026-12-27T10:05:48.000Z",
+      "excerpt": "「認知症のリスクを下げるために、何を食べればいいの？ 魚？ 特別な栄養素？」――たとえば、こんな疑問です。 この疑問に関わる論文を、認知症専門医として紹介します。2024年に医学誌 Age and Ageing に掲載された、栄養と認知症予防について、臨床医向けに今の知見をまとめた総説（ナラティブレビュー）です。新しく人を集めて調べた研…"
+    },
+    {
+      "title": "住民2人の会が線路を公園に、そして近くの声を聞き直した──ニューヨークの「ハイライン」【コミュニティデザインの実例 #094】",
+      "permalink": "https://note.com/dementiacom/n/n91ff8c493f94",
+      "image_url": "https://assets.st-note.com/production/uploads/images/356585749/rectangle_large_type_2_dc912630a76051ba50f3616a627bb94a.jpeg?width=800",
+      "published_at": "2026-12-27T06:53:35.000Z",
+      "excerpt": "使われなくなった高架の貨物線の上には、鳥や風が運んだ種で草地ができていました。2人の住民が会をつくり、取り壊しが求められていた線路を、空中の公園に変えました。ところが開園のあと、その会自身が「すぐ近くに住む人たちを十分に巻き込めなかった」と振り返っています。 今回は海外編として、アメリカ・ニューヨークの「ハイライン（The High L…"
+    },
     {
       "title": "職員はいない。6つの班が週がわりで台所に立つ。フィンランド・ヘルシンキ、48歳からの持ち家型の住まい「ロップキリ」の暮らし・費用・課題【コレクティブハウスの暮らし 第62回】",
       "permalink": "https://note.com/dementiacom/n/n919f24d989cd",
@@ -40,27 +61,6 @@
       "image_url": "https://assets.st-note.com/production/uploads/images/356099802/rectangle_large_type_2_eadabe6f3620bc16c65bb0735d639918.jpeg?width=800",
       "published_at": "2026-12-26T10:07:54.000Z",
       "excerpt": "「歩く力や握る力の衰えと、もの忘れ。年をとると、どちらが先に下がり始めるの？」――たとえば、こんな疑問です。 この疑問に関わる研究を、認知症専門医として、2024年に医学誌 Lancet Healthy Longevity に掲載された論文のデータで紹介します。米国の3つの地域の研究で、亡くなった後に脳を調べた65歳以上の1,303人の…"
-    },
-    {
-      "title": "住民が入居の前から計画に加わった住宅地──ドイツ・フライブルクの「ヴォーバン地区」【コミュニティデザインの実例 #092】",
-      "permalink": "https://note.com/dementiacom/n/n322b0e56d1f5",
-      "image_url": "https://assets.st-note.com/production/uploads/images/356004524/rectangle_large_type_2_7355338d0219692bd854d7b1ce125d0c.jpeg?width=800",
-      "published_at": "2026-12-26T06:58:25.000Z",
-      "excerpt": "家のすぐ前の通りで子どもが遊び、歩いて行ける広場で週に一度の市場が開かれる。そんな住宅地を、住む人たちが入居の前から話し合ってつくってきた町があります。 今回は海外編として、ドイツ南西部の都市フライブルクの「ヴォーバン地区」を、「住む人が計画の段階から加わり、車に頼りすぎない暮らしと、顔を合わせる場所を一緒に形にしてきたまち」として読ん…"
-    },
-    {
-      "title": "当番は義務、でも病気のときの免除も決めてある。スウェーデン・マルメの賃貸コレクティブハウス「ソフィエルンド」の暮らし・費用・課題【コレクティブハウスの暮らし 第60回】",
-      "permalink": "https://note.com/dementiacom/n/n937a53eed60c",
-      "image_url": "https://assets.st-note.com/production/uploads/images/355946270/rectangle_large_type_2_3efb93c61240a1a813bea6a4b4a6b1f6.jpeg?width=800",
-      "published_at": "2026-12-26T04:43:44.000Z",
-      "excerpt": "夕方、大きな食堂に夕食が並びます。つくったのは料理の専門家ではなく、その日の当番の住人たち。業務用の大きな台所で、多いときは65人分までを見こんで用意します。「ときどき料理を失敗します。足りなくなることもあります」と、住人の会の代表は2016年の取材に話しています。食堂のとなりには本棚のある読書の一角があり、上映室で子ども向けの映画がか…"
-    },
-    {
-      "title": "できることが変わったら、役割をどう変えていく？ 本人たちのガイドと意思決定支援ガイドラインから【認知症の気になる疑問】",
-      "permalink": "https://note.com/dementiacom/n/n55785bcb5654",
-      "image_url": "https://assets.st-note.com/production/uploads/images/355899974/rectangle_large_type_2_76ae64c9bf3b39bd00cb69da97365052.jpeg?width=800",
-      "published_at": "2026-12-26T03:06:09.000Z",
-      "excerpt": "できることが少しずつ変わってきたとき、家の中の役割をどう変えていけばよいのか。検索では「認知症 役割 変化 支援」という言葉が調べられています。この疑問に、認知症専門医として、認知症の本人たちが作ったガイドと、厚生労働省の意思決定支援ガイドライン（第2版）をもとにお答えします。 12月23日の回では、地域で活動できる場の相談先を取り上げ…"
     }
   ]
 }
